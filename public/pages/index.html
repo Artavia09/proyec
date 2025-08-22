@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gato</title>
+    <link rel="stylesheet" href="../css/styless.css" />
+  </head>
+  <body>
+    <div class="menu" id="menu">
+      <h1>Gato</h1>
+      <p>Selecciona el modo de juego</p>
+      <button onclick="startGame('pvp')">1 vs 1</button>
+      <button onclick="startGame('npc')">Contra NPC</button>
+    </div>
+    <div class="game hidden" id="game">
+      <h2 id="turno">Turno de: X</h2>
+      <div class="board" id="board"></div>
+      <p id="mensaje"></p>
+      <button onclick="resetGame()">Reiniciar</button>
+    </div>
+    <canvas id="confetti"></canvas>
+    <script src="../js/confeti.js"></script>
+    <script src="../js/js.js"></script>
+  </body>
+</html>
